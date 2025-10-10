@@ -1,0 +1,67 @@
+# === Python ===
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+*.egg
+*.log
+
+# === Django ===
+*.sqlite3
+db.sqlite3
+/media/
+/staticfiles/
+/local_settings.py
+
+# === Virtual Environments ===
+venv/
+env/
+ENV/
+.venv/
+
+# === Environment Variables ===
+.env
+.env.*
+*.env
+
+# === IDE / Editor ===
+.vscode/
+.idea/
+
+# === OS Files ===
+.DS_Store
+Thumbs.db
+
+# === Docker ===
+# Ignore build artifacts and intermediate containers
+*.pid
+*.seed
+*.pid.lock
+
+# === Migrations Cache (optional) ===
+*/migrations/__pycache__/
+*/migrations/*.pyc
+# Uncomment the next line if you want to ignore migration files entirely
+# */migrations/
+
+# === Logs and Backups ===
+*.log
+*.bak
+*.tmp
+*.swp
+*.swo
+
+# === Python Test / Coverage ===
+.coverage
+.tox/
+.nox/
+.pytest_cache/
+htmlcov/
+
+# === Build / Distribution ===
+build/
+dist/
+*.manifest
+*.spec
